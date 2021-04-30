@@ -30,7 +30,7 @@ Supports **lp** (learning points gained), **lph** (learning point gained per hou
 They are interchangeable in examples below:
 - `lp:` will highlight any item that gives lp.
 - `lp:>X` will highlight any item that gives more than `X` lp.
-- other signs (**+**, **<**, **=**) work the same as in **Contents search**.
+- other signs (**+**, **<**, **=**) work the same as in [Contents search](#contents-search).
 
 ### FEP search
 Full format: `fep:[type][sign][value]`. 
