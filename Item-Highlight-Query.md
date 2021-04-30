@@ -18,7 +18,7 @@ Full format `has:[txt][sign][value]` will highlight all items that have _[txt]_ 
 
 ### Quality search 
 Full format: `q[:][sign][value]` 
-- `[sign]` is either **>**, **+**, **<**, **=** and works the same as for **Contents search**.
+- `[sign]` is either **>**, **+**, **<**, **=** and works the same as for [Contents search](#contents-search).
 
 **Examples:**
 - `q:>5` will highlight all items with quality higher than 5
